@@ -1,0 +1,45 @@
+{
+  "id": "PC-CMP-01-076",
+  "title": "Conjugate differences and moment obstructions",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Signed triple errors"
+  ],
+  "summary": "For each prime at least five dividing the volume in dimension at least five, a conjugate difference forces an even resonance. The first moments give a stronger test for large prime divisors and constrain all nonzero multiplicities modulo the prime.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Tao Zhang, Yanlu Lian and Gennian Ge. On lattice tilings of the integer lattice by limited magnitude error balls B(n,2,1,1)",
+      "url": "https://arxiv.org/abs/2301.05834"
+    },
+    {
+      "name": "Ang Xiao. On Lattice Tilings by Symmetric Limited Magnitude Error Balls: Q-polynomials and Ideal Characterization",
+      "url": "https://arxiv.org/abs/2611.02394"
+    },
+    {
+      "name": "Peter Horak, Dongryul Kim. Algebraic Method in Tilings",
+      "url": "https://arxiv.org/abs/1603.00051"
+    },
+    {
+      "name": "Rachel Greenfeld and Terence Tao. The structure of translational tilings in the integer lattice",
+      "url": "https://arxiv.org/abs/2010.03254"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

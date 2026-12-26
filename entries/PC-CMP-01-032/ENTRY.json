@@ -1,0 +1,43 @@
+{
+  "id": "PC-CMP-01-032",
+  "title": "Polynomial sparsity and the Poisson variational problem",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Enumerating Sidon sets"
+  ],
+  "summary": "In a polynomially sparse regime the maximum Sidon subset and the logarithm of the weighted count have distinct Poisson limits. We derive fixed-cardinality estimates and give a range in which the normalization of the log partition function fails.",
+  "sources": [
+    {
+      "name": "Yoshiharu Kohayakawa, Sang June Lee, Vojtěch Rödl and Wojciech Samotij. The number of Sidon sets and the maximum size of Sidon sets contained in a sparse random set of integers",
+      "url": "https://www.math.tau.ac.il/~samotij/papers/Sidon.pdf"
+    },
+    {
+      "name": "Tianchi Yang. Hypergraph containers with deferred constraints",
+      "url": "https://arxiv.org/abs/2611.39808"
+    },
+    {
+      "name": "Marcelo Campos, Wojciech Samotij. Towards an optimal hypergraph container lemma",
+      "url": "https://arxiv.org/abs/2408.06617"
+    },
+    {
+      "name": "Imre Ruzsa. Solving a linear equation in a set of integers I",
+      "url": "https://doi.org/10.4064/aa-65-3-259-282"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

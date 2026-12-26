@@ -1,0 +1,44 @@
+{
+  "id": "PC-CMP-01-127",
+  "title": "Exponential bounds for long gaps",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Long gaps in affine lattices"
+  ],
+  "summary": "For every bounded mark interval of positive length we obtain exponential upper and lower bounds. For intervals extending more than sixteen units on both sides we give the exact leading constant and quantitative remainders.",
+  "sources": [
+    {
+      "name": "Carl Ludwig Siegel. A Mean Value Theorem in Geometry of Numbers",
+      "url": "https://doi.org/10.2307/1969027"
+    },
+    {
+      "name": "Jens Marklof. Entry and return times for semi-flows",
+      "url": "https://arxiv.org/abs/1605.02715"
+    },
+    {
+      "name": "Dmitry Kleinbock, Shahriar Mirzadeh. Dimension drop for diagonalizable flows on homogeneous spaces",
+      "url": "https://arxiv.org/abs/2207.13155"
+    },
+    {
+      "name": "Andreas Strömbergsson. On the probability of a random lattice avoiding a large convex set",
+      "url": "https://arxiv.org/abs/1008.3805"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

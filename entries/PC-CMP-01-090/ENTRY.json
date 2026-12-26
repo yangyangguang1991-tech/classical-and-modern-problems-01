@@ -1,0 +1,48 @@
+{
+  "id": "PC-CMP-01-090",
+  "title": "Which spectral gap loses reality first?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Boundary feedback in finite chains"
+  ],
+  "summary": "For the j-th gap near a band edge, the first correction in the log radius is proportional to (j + 1) to the power two thirds times the cube root of the length. The remainder is bounded by a constant depending on the potential width times j + 1. Only the outermost gaps minimize for sufficiently long paths.",
+  "sources": [
+    {
+      "name": "Ilya Goldsheid, Sasha Sodin. Real eigenvalues in the non-Hermitian Anderson model",
+      "url": "https://arxiv.org/abs/1707.02181"
+    },
+    {
+      "name": "Mark S. Ashbaugh, Evans M. Harrell II and Roman Svirsky. On minimal and maximal eigenvalue gaps and their causes",
+      "url": "https://msp.org/pjm/1991/147-1/pjm-v147-n1-p01-s.pdf"
+    },
+    {
+      "name": "Gerald Teschl. Oscillation Theory and Renormalized Oscillation Theory for Jacobi Operators",
+      "url": "https://www.mat.univie.ac.at/~gerald/ftp/articles/OscJac.html"
+    },
+    {
+      "name": "Michael Bishop, Jan Wehr. Ground State Energy of the One-Dimensional Discrete Random Schrödinger Operator with Bernoulli Potential",
+      "url": "https://arxiv.org/abs/1109.4109"
+    },
+    {
+      "name": "Michael Bishop, Vita Borovyk, Jan Wehr. Lifschitz Tails for Random Schrödinger Operator in Bernoulli Distributed Potentials",
+      "url": "https://arxiv.org/abs/1403.5533"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

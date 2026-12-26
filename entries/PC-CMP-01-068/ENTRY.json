@@ -1,0 +1,55 @@
+{
+  "id": "PC-CMP-01-068",
+  "title": "Restricted bases beyond the repetition length",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "Among perfect restricted bases of order s at least two with more than 2s + 1 elements, only the 23-element basis of order three in the elementary abelian group of order 2048 is possible.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Yuri Bazlov. MATH32031 Coding Theory, Week 10. Golay codes and classification of perfect codes",
+      "url": "https://personalpages.manchester.ac.uk/staff/yuri.bazlov/code/notes/lecnotes.pdf#page=102"
+    },
+    {
+      "name": "Béla Bajnok, Connor Berson and Hoang Anh Just. On Perfect Bases in Finite Abelian Groups",
+      "url": "https://arxiv.org/abs/2211.13675"
+    },
+    {
+      "name": "trureturing. A Golay quotient and the perfect restricted basis classification",
+      "url": "https://www.trureturing.org/research/bajnok-2022-perfect-restricted-bases-conjecture-22-golay/"
+    },
+    {
+      "name": "Béla Bajnok. A Walk Through Some Newer Parts of Additive Combinatorics",
+      "url": "https://arxiv.org/abs/2211.01893"
+    },
+    {
+      "name": "M. R. Best. On the existence of perfect codes. Final page, Lemma 4",
+      "url": "https://ir.cwi.nl/pub/7422/7422D.pdf#page=32"
+    },
+    {
+      "name": "Olof Heden. A survey of perfect codes",
+      "url": "https://www.aimsciences.org/article/doi/10.3934/amc.2008.2.223"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

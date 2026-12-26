@@ -1,0 +1,38 @@
+{
+  "id": "PC-CMP-01-026",
+  "title": "Equal-length decompositions near an interval",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Sidon extraction and partitions"
+  ],
+  "summary": "The eventual threshold for exact partitions of an interval into J-mark rulers is asymptotic to J. A quantitative estimate permits holes and extends some prescribed families.",
+  "sources": [
+    {
+      "name": "Xiaodong Xu, Baoxin Xiu, Changjun Fan, Meilian Liang. Some constructive results on Disjoint Golomb Rulers",
+      "url": "https://arxiv.org/abs/2409.14409"
+    },
+    {
+      "name": "Imre Ruzsa. Solving a linear equation in a set of integers I",
+      "url": "https://doi.org/10.4064/aa-65-3-259-282"
+    },
+    {
+      "name": "R. C. Baker, G. Harman and J. Pintz. The difference between consecutive primes, II",
+      "url": "https://www.cs.umd.edu/~gasarch/BLOGPAPERS/BakerHarmanPintz.pdf"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

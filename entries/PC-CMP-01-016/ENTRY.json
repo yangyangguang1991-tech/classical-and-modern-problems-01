@@ -1,0 +1,39 @@
+{
+  "id": "PC-CMP-01-016",
+  "title": "Low-rank changes of adjacency matrices",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Reconstruction from polynomial decks"
+  ],
+  "summary": "Two-star changes preserve the whole characteristic polynomial under deck alignment. In an independent-edge graph of density bounded away from zero and one, any nonisomorphic competitor matching degrees and triangle counts has binary difference rank tending to infinity in probability.",
+  "sources": [
+    {
+      "name": "Thomás Jung Spier. Efficient reconstruction of the characteristic polynomial",
+      "url": "https://arxiv.org/abs/2503.17853"
+    },
+    {
+      "name": "Seven and Ünal. Congruence invariants of matrix mutation",
+      "url": "https://doi.org/10.1016/j.jpaa.2025.107920"
+    },
+    {
+      "name": "Ziqing Xiang. Almost all graphs are determined by their generalized spectrum",
+      "url": "https://arxiv.org/abs/2610.11047v2"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

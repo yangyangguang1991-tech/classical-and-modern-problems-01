@@ -1,0 +1,36 @@
+{
+  "id": "PC-CMP-01-088",
+  "title": "The subleading scale of the feedback threshold",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Boundary feedback in finite chains"
+  ],
+  "summary": "For a fixed positive potential width the logarithmic correction to the leading exponential rate is of order N to the power one third. The lower bound combines losses from the edge energy and from the number of low sites. A trial potential gives an explicit upper coefficient.",
+  "sources": [
+    {
+      "name": "Ilya Goldsheid, Sasha Sodin. Real eigenvalues in the non-Hermitian Anderson model",
+      "url": "https://arxiv.org/abs/1707.02181"
+    },
+    {
+      "name": "Mark S. Ashbaugh, Evans M. Harrell II and Roman Svirsky. On minimal and maximal eigenvalue gaps and their causes",
+      "url": "https://msp.org/pjm/1991/147-1/pjm-v147-n1-p01-s.pdf"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

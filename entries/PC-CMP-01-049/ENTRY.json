@@ -1,0 +1,35 @@
+{
+  "id": "PC-CMP-01-049",
+  "title": "Prescribed periods and translation classes",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "For one-sided errors at length 2s + 1, a subgroup of prescribed periods determines both the number of centre sets and the number of translation classes. Counting classes includes the case in which a shift complements every bit.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Béla Bajnok, Connor Berson and Hoang Anh Just. On Perfect Bases in Finite Abelian Groups",
+      "url": "https://arxiv.org/abs/2211.13675"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

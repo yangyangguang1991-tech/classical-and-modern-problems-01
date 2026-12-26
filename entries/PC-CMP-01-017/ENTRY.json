@@ -1,0 +1,43 @@
+{
+  "id": "PC-CMP-01-017",
+  "title": "Reconstruction of almost all labelled graphs",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Reconstruction from polynomial decks"
+  ],
+  "summary": "With probability tending to one the ordinary polynomial deck of a uniform labelled graph determines its isomorphism class and a realization can be found in polynomial time. A separate argument recovers the polynomial at every fixed positive density.",
+  "sources": [
+    {
+      "name": "Thomás Jung Spier. Efficient reconstruction of the characteristic polynomial",
+      "url": "https://arxiv.org/abs/2503.17853"
+    },
+    {
+      "name": "Lv, Wang and Zhang. Nearly Cospectral Graphs and the Polynomial Reconstruction Problem",
+      "url": "https://doi.org/10.37236/14650"
+    },
+    {
+      "name": "Ziqing Xiang. Almost all graphs are determined by their generalized spectrum",
+      "url": "https://arxiv.org/abs/2610.11047v2"
+    },
+    {
+      "name": "V. Arvind, Frank Fuhlbrück, Johannes Köbler, Oleg Verbitsky. On a Hierarchy of Spectral Invariants for Graphs",
+      "url": "https://arxiv.org/abs/2310.04391"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

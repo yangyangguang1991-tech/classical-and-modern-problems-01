@@ -1,0 +1,58 @@
+{
+  "id": "PC-CMP-01-003",
+  "title": "Counting translated trace lines without double counting",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Rainbow windows in finite geometry"
+  ],
+  "summary": "Counting negative translates, the scalar point in characteristic three and disjoint triples in larger characteristics improves the trace-line bound. Two further comparisons use different blocking hypotheses.",
+  "sources": [
+    {
+      "name": "Edgardo Roldán-Pensado, Miguel Raggi, Tania Garibay. Bounds for Sidon-Ramsey and van der Waerden numbers",
+      "url": "https://arxiv.org/abs/2611.41715"
+    },
+    {
+      "name": "Aart Blokhuis. On the size of a blocking set in PG(2,p)",
+      "url": "https://doi.org/10.1007/BF01305953"
+    },
+    {
+      "name": "A. A. Bruen. Blocking Sets in Finite Projective Planes",
+      "url": "https://doi.org/10.1137/0121041"
+    },
+    {
+      "name": "Stephen D. Cohen and Mateja Prešern. Primitive finite field elements with prescribed trace",
+      "url": "https://researchportal.hw.ac.uk/en/publications/primitive-finite-field-elements-with-prescribed-trace/"
+    },
+    {
+      "name": "Péter Sziklai. On small blocking sets and their linearity",
+      "url": "https://doi.org/10.1016/j.jcta.2008.01.006"
+    },
+    {
+      "name": "O. Polverino and L. Storme. Small minimal blocking sets in PG(2, q cubed)",
+      "url": "https://biblio.ugent.be/publication/161790"
+    },
+    {
+      "name": "Péter Sziklai. The linearity conjecture",
+      "url": "https://arxiv.org/abs/2610.30503v1"
+    },
+    {
+      "name": "J. De Beule and G. Van de Voorde. The minimum size of a linear set",
+      "url": "https://doi.org/10.1016/j.jcta.2018.12.008"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

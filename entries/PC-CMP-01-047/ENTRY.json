@@ -1,0 +1,35 @@
+{
+  "id": "PC-CMP-01-047",
+  "title": "Exclusion in the quadratic range",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "For radius t at least two, among dimensions greater than t and at most t squared plus twice t, one-sided unit errors tile exactly in dimensions t + 1 and 2t + 1. A local inequality and two fixed polynomial expansions exclude the upper interval.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Béla Bajnok, Connor Berson and Hoang Anh Just. On Perfect Bases in Finite Abelian Groups",
+      "url": "https://arxiv.org/abs/2211.13675"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

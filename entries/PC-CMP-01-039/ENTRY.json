@@ -1,0 +1,47 @@
+{
+  "id": "PC-CMP-01-039",
+  "title": "Existence of radius-one codes in the even-sum lattice",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Root lattices and signed double errors"
+  ],
+  "summary": "Allowing arbitrary centres leaves precisely dimensions two, three and four for perfect codes of radius one in the even-sum lattice. Local tripling and a forced period in one residue class suffice.",
+  "sources": [
+    {
+      "name": "Mladen Kovačević. Sidon Sets, Difference Sets, and Codes in $A_n$ Lattices",
+      "url": "https://arxiv.org/abs/1409.5276"
+    },
+    {
+      "name": "Tao Zhang, Yanlu Lian and Gennian Ge. On lattice tilings of the integer lattice by limited magnitude error balls B(n,2,1,1)",
+      "url": "https://arxiv.org/abs/2301.05834"
+    },
+    {
+      "name": "Ka Hin Leung, Yue Zhou. No lattice tiling of $\\mathbb{Z}^n$ by Lee Sphere of radius 2",
+      "url": "https://arxiv.org/abs/1808.08520"
+    },
+    {
+      "name": "Peter Horak, Dongryul Kim. 50 Years of the Golomb--Welch Conjecture",
+      "url": "https://arxiv.org/abs/1706.03589"
+    },
+    {
+      "name": "Bocong Chen, Jing Huang, Gaojun Luo. The Golomb--Welch conjecture for arbitrary centre sets",
+      "url": "https://arxiv.org/abs/2610.34291"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

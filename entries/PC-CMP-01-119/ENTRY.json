@@ -1,0 +1,48 @@
+{
+  "id": "PC-CMP-01-119",
+  "title": "Exceptional couplings for repeated coincidences",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Metric laws for spectral switching"
+  ],
+  "summary": "Repeated strict mergers and the variant allowing triple ties have critical logarithmic gauge exponent two. We also determine the Hausdorff dimension for polynomial proximity and the limiting distribution of scaled distances at irrational frequency ratios.",
+  "sources": [
+    {
+      "name": "Balázs Hetényi and Balázs Dóra. Localized states and skin effect around non-Hermitian impurities in tight-binding models",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/xbj1-hfyf"
+    },
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "Illya M. Karabash, Olga M. Logachova, Ievgen V. Verbytskyi. Nonlinear bang-bang eigenproblems and optimization of resonances in layered cavities",
+      "url": "https://arxiv.org/abs/1508.04706"
+    },
+    {
+      "name": "Illya M. Karabash, Herbert Koch, Ievgen V. Verbytskyi. Pareto optimization of resonances and minimum-time control",
+      "url": "https://arxiv.org/abs/1808.09186"
+    },
+    {
+      "name": "Victor Beresnevich and Sanju Velani. A Mass Transference Principle and the Duffin–Schaeffer conjecture for Hausdorff measures",
+      "url": "https://annals.math.princeton.edu/2006/164-3/p06"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

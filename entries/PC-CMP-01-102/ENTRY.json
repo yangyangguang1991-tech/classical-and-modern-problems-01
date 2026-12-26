@@ -1,0 +1,40 @@
+{
+  "id": "PC-CMP-01-102",
+  "title": "Independent potentials near criticality",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Weak potentials in two coupled half-chains"
+  ],
+  "summary": "For bounded detuning near the critical coupling the two independent arms improve the leading coefficient precisely below a unique absolute detuning. Two rational endpoints enclose the transition within a width of four times ten to the power minus sixteen.",
+  "sources": [
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "S. Longhi. Spectral singularities in a non-Hermitian Friedrichs-Fano-Anderson model",
+      "url": "https://arxiv.org/abs/1001.0964"
+    },
+    {
+      "name": "Wencai Liu. Criteria for embedded eigenvalues for discrete Schrödinger operators",
+      "url": "https://arxiv.org/abs/1805.02817"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "PC-CMP-01-072",
+  "title": "Power sums and a reduction modulo nineteen",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "For general radius s at least four and dimension at least s squared plus twice s plus one, a tiling implies the existence of an everywhere normal tiling. Arithmetic tests eliminate all 916 parameter pairs outside the range of the ten inequalities.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Béla Bajnok, Connor Berson and Hoang Anh Just. On Perfect Bases in Finite Abelian Groups",
+      "url": "https://arxiv.org/abs/2211.13675"
+    },
+    {
+      "name": "Peter Horak, Dongryul Kim. Algebraic Method in Tilings",
+      "url": "https://arxiv.org/abs/1603.00051"
+    },
+    {
+      "name": "Rachel Greenfeld and Terence Tao. The structure of translational tilings in the integer lattice",
+      "url": "https://arxiv.org/abs/2010.03254"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

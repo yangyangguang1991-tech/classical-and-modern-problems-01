@@ -1,0 +1,47 @@
+{
+  "id": "PC-CMP-01-054",
+  "title": "Prime-power zeros without periodicity",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "Every prime dividing the size of a translational tile forces a character zero whose order is a power of that prime. A two-prime separation test rules out the one-sided triple-error ball in dimension twelve.",
+  "sources": [
+    {
+      "name": "Peter Horak, Dongryul Kim. Algebraic Method in Tilings",
+      "url": "https://arxiv.org/abs/1603.00051"
+    },
+    {
+      "name": "Rachel Greenfeld and Terence Tao. The structure of translational tilings in the integer lattice",
+      "url": "https://arxiv.org/abs/2010.03254"
+    },
+    {
+      "name": "T. Y. Lam, K. H. Leung. On vanishing sums for roots of unity",
+      "url": "https://arxiv.org/abs/math/9511209"
+    },
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Béla Bajnok, Connor Berson and Hoang Anh Just. On Perfect Bases in Finite Abelian Groups",
+      "url": "https://arxiv.org/abs/2211.13675"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

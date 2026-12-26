@@ -1,0 +1,42 @@
+{
+  "series": "Classical and Modern Problems",
+  "title": "Classical and Modern Problems, Volume I",
+  "identifier": "CMP-01",
+  "volume": 1,
+  "volume_type": "general",
+  "entry_index": "catalog.json",
+  "entries": 146,
+  "version": "1.0.0",
+  "downloads": [
+    {
+      "file": "classical-and-modern-problems-01-v1.0.0.zip",
+      "label": "Complete volume (ZIP)"
+    }
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Rainbow windows in finite geometry",
+    "Reconstruction from polynomial decks",
+    "Sidon extraction and partitions",
+    "Enumerating Sidon sets",
+    "Root lattices and signed double errors",
+    "One-sided errors and restricted bases",
+    "Signed triple errors",
+    "Boundary feedback in finite chains",
+    "Weak potentials in two coupled half-chains",
+    "Optimal supercritical potentials",
+    "Metric laws for spectral switching",
+    "Long gaps in affine lattices"
+  ],
+  "description": "Problems in additive combinatorics, graph spectra, lattice tilings and non-Hermitian spectral theory.",
+  "language": "English",
+  "guide": "GUIDE.md",
+  "catalog": "CATALOG.md",
+  "licenses": {
+    "manuscripts": "CC-BY-4.0",
+    "software": "MIT"
+  }
+}

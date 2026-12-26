@@ -1,0 +1,51 @@
+{
+  "id": "PC-CMP-01-051",
+  "title": "Restricted sums of at most three terms",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "For at least four basis elements the perfect restricted triple bases occur only at sizes four, seven and 23. There are respectively six, eight and 2,534,272,925,184,000 labelled kernels. The proof combines character moments with small quotient enumerations.",
+  "sources": [
+    {
+      "name": "Béla Bajnok, Connor Berson and Hoang Anh Just. On Perfect Bases in Finite Abelian Groups",
+      "url": "https://arxiv.org/abs/2211.13675"
+    },
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "trureturing. A Golay quotient and the perfect restricted basis classification",
+      "url": "https://www.trureturing.org/research/bajnok-2022-perfect-restricted-bases-conjecture-22-golay/"
+    },
+    {
+      "name": "P. Delsarte and J. M. Goethals. Unrestricted codes with the Golay parameters are unique",
+      "url": "https://doi.org/10.1016/0012-365X(75)90047-3"
+    },
+    {
+      "name": "Yuri Bazlov. MATH32031 Coding Theory, Week 10. Golay codes and classification of perfect codes",
+      "url": "https://personalpages.manchester.ac.uk/staff/yuri.bazlov/code/notes/lecnotes.pdf#page=102"
+    },
+    {
+      "name": "Eric W. Weisstein. Mathieu Group M23. MathWorld",
+      "url": "https://mathworld.wolfram.com/MathieuGroupM23.html"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

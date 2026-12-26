@@ -1,0 +1,44 @@
+{
+  "id": "PC-CMP-01-117",
+  "title": "Switch locations to the right of accumulation",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Optimal supercritical potentials"
+  ],
+  "summary": "On the right of a resonance with a saturated first marker the first interior index passes through all large integers. The oriented optimizer is unique and the height is continuously differentiable. We locate the curvature jumps and compute the phase dependence of the height.",
+  "sources": [
+    {
+      "name": "Balázs Hetényi, Balázs Dóra. Localized states and skin effect around non-Hermitian impurities in tight-binding models",
+      "url": "https://arxiv.org/abs/2508.00519"
+    },
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "Illya M. Karabash, Olga M. Logachova, Ievgen V. Verbytskyi. Nonlinear bang-bang eigenproblems and optimization of resonances in layered cavities",
+      "url": "https://arxiv.org/abs/1508.04706"
+    },
+    {
+      "name": "Illya M. Karabash, Herbert Koch, Ievgen V. Verbytskyi. Pareto optimization of resonances and minimum-time control",
+      "url": "https://arxiv.org/abs/1808.09186"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

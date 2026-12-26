@@ -1,0 +1,44 @@
+{
+  "id": "PC-CMP-01-113",
+  "title": "Moving phases and eventual periodicity",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Optimal supercritical potentials"
+  ],
+  "summary": "For any fixed coupling above one and every sufficiently small positive amplitude, all optimal pairs consist of equal arms and every maximizing arm is eventually periodic. We give restrictions on the order of interior sites and prove countability at each amplitude and finiteness outside a countable set.",
+  "sources": [
+    {
+      "name": "Balázs Hetényi, Balázs Dóra. Localized states and skin effect around non-Hermitian impurities in tight-binding models",
+      "url": "https://arxiv.org/abs/2508.00519"
+    },
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "Illya M. Karabash, Olga M. Logachova, Ievgen V. Verbytskyi. Nonlinear bang-bang eigenproblems and optimization of resonances in layered cavities",
+      "url": "https://arxiv.org/abs/1508.04706"
+    },
+    {
+      "name": "Illya M. Karabash, Herbert Koch, Ievgen V. Verbytskyi. Pareto optimization of resonances and minimum-time control",
+      "url": "https://arxiv.org/abs/1808.09186"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

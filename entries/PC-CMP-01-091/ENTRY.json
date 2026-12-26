@@ -1,0 +1,44 @@
+{
+  "id": "PC-CMP-01-091",
+  "title": "Two directed end couplings and a real spectrum",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Boundary feedback in finite chains"
+  ],
+  "summary": "At each sufficiently large length all bounded potentials give a real spectrum exactly for equal couplings. At positive product the common horizontal levels form a closed interval with explicit endpoints. A single potential can close several prescribed signs at suitably chosen energies. Opposite signs permit a nonreal fraction tending to one.",
+  "sources": [
+    {
+      "name": "Artur Avila. On the spectrum and Lyapunov exponent of limit periodic Schrodinger operators",
+      "url": "https://arxiv.org/abs/0807.4339"
+    },
+    {
+      "name": "P. Wang, K. L. Zhang, Z. Song. Semi-localization transition driven by a single asymmetrical tunneling",
+      "url": "https://arxiv.org/abs/1909.02888"
+    },
+    {
+      "name": "Cui-Xian Guo, Xueliang Wang, Haiping Hu and Shu Chen. Accumulation of scale-free localized states induced by local non-Hermiticity",
+      "url": "https://doi.org/10.1103/PhysRevB.107.134121"
+    },
+    {
+      "name": "Aziz Hasan, Anant Vijay Varma, Namit Anand, Sourin Das. Universality and Dynamical Inequivalence in Isospectral Non-Hermitian Anderson Transitions",
+      "url": "https://arxiv.org/abs/2607.07714"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

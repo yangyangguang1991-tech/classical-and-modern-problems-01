@@ -1,0 +1,43 @@
+{
+  "id": "PC-CMP-01-053",
+  "title": "Recovering a tiling from two local choices",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "If at most two occupied parity classes can serve any received word, one-sided triple-error tilings in dimension at least seven arise at lengths seven and 23 by restoring one bit as a function of the projected integer sum. The result is conditional on the two-candidate hypothesis.",
+  "sources": [
+    {
+      "name": "P. Delsarte and J. M. Goethals. Unrestricted codes with the Golay parameters are unique",
+      "url": "https://doi.org/10.1016/0012-365X(75)90047-3"
+    },
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Yuri Bazlov. MATH32031 Coding Theory, Week 10. Golay codes and classification of perfect codes",
+      "url": "https://personalpages.manchester.ac.uk/staff/yuri.bazlov/code/notes/lecnotes.pdf#page=102"
+    },
+    {
+      "name": "Eric W. Weisstein. Mathieu Group M23. MathWorld",
+      "url": "https://mathworld.wolfram.com/MathieuGroupM23.html"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "PC-CMP-01-034",
+  "title": "Structure at equality in group counting bounds",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Enumerating Sidon sets"
+  ],
+  "summary": "For four classes of odd group orders, equality in the counting bound is equivalent to a large Sidon set in a quotient or an almost complete system of reflected pairs with all transversals Sidon.",
+  "sources": [
+    {
+      "name": "Tianchi Yang. Hypergraph containers with deferred constraints",
+      "url": "https://arxiv.org/abs/2611.39808"
+    },
+    {
+      "name": "Marcelo Campos, Wojciech Samotij. Towards an optimal hypergraph container lemma",
+      "url": "https://arxiv.org/abs/2408.06617"
+    },
+    {
+      "name": "Sean Eberhard, Freddie Manners. The apparent structure of dense Sidon sets",
+      "url": "https://arxiv.org/abs/2107.05744"
+    },
+    {
+      "name": "László Babai and Vera T. Sós. Sidon Sets in Groups and Induced Subgraphs of Cayley Graphs",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0195669885800019"
+    },
+    {
+      "name": "Matt DeVos. A short proof of Kneser's addition theorem for abelian groups",
+      "url": "https://arxiv.org/abs/1303.3539"
+    },
+    {
+      "name": "Arthur Forey, Javier Fresán and Emmanuel Kowalski. Sidon Sets in Algebraic Geometry",
+      "url": "https://people.math.ethz.ch/~kowalski/algebraic-sidon-sets.pdf"
+    },
+    {
+      "name": "James Singer. A theorem in finite projective geometry and some applications to number theory",
+      "url": "https://doi.org/10.2307/1990067"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "PC-CMP-01-097",
+  "title": "Optimal response at zero detuning",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Weak potentials in two coupled half-chains"
+  ],
+  "summary": "A scalar maximization determines the optimal height at exact zero detuning. Opposite potentials on the two arms realize it and give a strictly higher peak than equal arms. The lattice construction preserves a zero real part.",
+  "sources": [
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "S. Longhi. Spectral singularities in a non-Hermitian Friedrichs-Fano-Anderson model",
+      "url": "https://arxiv.org/abs/1001.0964"
+    },
+    {
+      "name": "Wencai Liu. Criteria for embedded eigenvalues for discrete Schrödinger operators",
+      "url": "https://arxiv.org/abs/1805.02817"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

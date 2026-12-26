@@ -1,0 +1,50 @@
+{
+  "id": "PC-CMP-01-002",
+  "title": "Frobenius orbits and collinear triples",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Rainbow windows in finite geometry"
+  ],
+  "summary": "An orbit of a trace-zero generator gives a squared logarithmic correction to the projective bound. In the exponential family a repeated slope saves two positions for almost all primes.",
+  "sources": [
+    {
+      "name": "Edgardo Roldán-Pensado, Miguel Raggi, Tania Garibay. Bounds for Sidon-Ramsey and van der Waerden numbers",
+      "url": "https://arxiv.org/abs/2611.41715"
+    },
+    {
+      "name": "Aart Blokhuis. On the size of a blocking set in PG(2,p)",
+      "url": "https://doi.org/10.1007/BF01305953"
+    },
+    {
+      "name": "A. A. Bruen. Blocking Sets in Finite Projective Planes",
+      "url": "https://doi.org/10.1137/0121041"
+    },
+    {
+      "name": "Stephen D. Cohen and Mateja Prešern. Primitive finite field elements with prescribed trace",
+      "url": "https://researchportal.hw.ac.uk/en/publications/primitive-finite-field-elements-with-prescribed-trace/"
+    },
+    {
+      "name": "Solomon W. Golomb. Algebraic constructions for Costas arrays",
+      "url": "https://doi.org/10.1016/0097-3165(84)90015-3"
+    },
+    {
+      "name": "Francesco Pappalardi. On the Order of Finitely Generated Subgroups of Q* (mod p) and Divisors of p−1",
+      "url": "https://doi.org/10.1006/jnth.1996.0044"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

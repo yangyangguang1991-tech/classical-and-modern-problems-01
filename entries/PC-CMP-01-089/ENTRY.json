@@ -1,0 +1,32 @@
+{
+  "id": "PC-CMP-01-089",
+  "title": "Thresholds at fixed chain length",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Boundary feedback in finite chains"
+  ],
+  "summary": "The exact three-site radius and all minimizing potentials are determined. Alternation is optimal for sufficiently weak potentials on every fixed odd path. At fixed length the strong-potential limit has leading coefficient one.",
+  "sources": [
+    {
+      "name": "Mark S. Ashbaugh, Evans M. Harrell II and Roman Svirsky. On minimal and maximal eigenvalue gaps and their causes",
+      "url": "https://msp.org/pjm/1991/147-1/pjm-v147-n1-p01-s.pdf"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

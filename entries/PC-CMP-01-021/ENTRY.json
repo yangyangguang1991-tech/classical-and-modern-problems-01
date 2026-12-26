@@ -1,0 +1,63 @@
+{
+  "id": "PC-CMP-01-021",
+  "title": "Pointwise extraction in arbitrary finite sets",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Sidon extraction and partitions"
+  ],
+  "summary": "An affine projection gives a common inclusion bound for every point in a random generalized Sidon subset. We also give a partition bound and compute exact avoidance numbers for six families of disjoint rulers over a finite range of spans.",
+  "sources": [
+    {
+      "name": "Alexandre Bailleul, Robin Riblet. On the largest Sidon subset in a finite subset of $\\mathbb{R}^N$",
+      "url": "https://arxiv.org/abs/2605.03181"
+    },
+    {
+      "name": "Melvyn B. Nathanson. The Bose-Chowla argument for Sidon sets",
+      "url": "https://arxiv.org/abs/2104.12711"
+    },
+    {
+      "name": "sidon-palomar project. Affine compression and largest Sidon subsets. Research report and proof audit",
+      "url": "https://github.com/xinjiegit/sidon-palomar/blob/7a3e0ae77a4c83935bb146577005ef71b738f3b7/docs/research-report.tex"
+    },
+    {
+      "name": "Dohyun Park. Sidon subsets of finite real sets. Manuscript and Lean formalization",
+      "url": "https://doi.org/10.5281/zenodo.24528338"
+    },
+    {
+      "name": "James Singer. A theorem in finite projective geometry and some applications to number theory",
+      "url": "https://doi.org/10.2307/1990067"
+    },
+    {
+      "name": "Baoxin Xiu, Changjun Fan and Meilian Liang. On Disjoint Golomb Rulers",
+      "url": "https://arxiv.org/abs/1405.4535"
+    },
+    {
+      "name": "Xiaodong Xu, Baoxin Xiu, Changjun Fan, Meilian Liang. Some constructive results on Disjoint Golomb Rulers",
+      "url": "https://arxiv.org/abs/2409.14409"
+    },
+    {
+      "name": "Shubham Milind Phal and Gemini. A Counterexample to the Disjoint Golomb Rulers Conjecture",
+      "url": "https://github.com/shubhamphal/disjoint-golomb-rulers/tree/c7df4fb2d6af9b8b22d63577065eb4e2b9681d49"
+    },
+    {
+      "name": "Tyler B. Hughes. Disjoint Golomb Rulers Conjecture (H(I, J) = Y(I, J)): Counterexample at (1, 10) and Independent Confirmation at (2, 9)",
+      "url": "https://hexagonmath.org/2612.04458v1"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "PC-CMP-01-123",
+  "title": "Nonlinear phase and generic branch selection",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Metric laws for spectral switching"
+  ],
+  "summary": "The first phase correction is nonaffine in the frequency for all sufficiently large odd periods on each strict endpoint band. Almost every coupling therefore selects the uniform translation law.",
+  "sources": [
+    {
+      "name": "Balázs Hetényi and Balázs Dóra. Localized states and skin effect around non-Hermitian impurities in tight-binding models",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/xbj1-hfyf"
+    },
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "Illya M. Karabash, Olga M. Logachova, Ievgen V. Verbytskyi. Nonlinear bang-bang eigenproblems and optimization of resonances in layered cavities",
+      "url": "https://arxiv.org/abs/1508.04706"
+    },
+    {
+      "name": "Illya M. Karabash, Herbert Koch, Ievgen V. Verbytskyi. Pareto optimization of resonances and minimum-time control",
+      "url": "https://arxiv.org/abs/1808.09186"
+    },
+    {
+      "name": "Krzysztof Frączek, Ronggang Shi, Corinna Ulcigrai. Genericity on curves and applications: pseudo-integrable billiards, Eaton lenses and gap distributions",
+      "url": "https://arxiv.org/abs/1508.03946"
+    },
+    {
+      "name": "Anish Ghosh, Dubi Kelmer, Shucheng Yu. Effective density for inhomogeneous quadratic forms I: generic forms and fixed shifts",
+      "url": "https://arxiv.org/abs/1911.04739"
+    },
+    {
+      "name": "Dmitry Kleinbock, Ronggang Shi, Barak Weiss. Pointwise equidistribution with an error rate and with respect to unbounded functions",
+      "url": "https://arxiv.org/abs/1505.06717"
+    },
+    {
+      "name": "Carl Ludwig Siegel. A Mean Value Theorem in Geometry of Numbers",
+      "url": "https://doi.org/10.2307/1969027"
+    },
+    {
+      "name": "Daniel El-Baz, Jens Marklof, Ilya Vinogradov. The distribution of directions in an affine lattice: two-point correlations and mixed moments",
+      "url": "https://arxiv.org/abs/1306.0028"
+    },
+    {
+      "name": "Jens Marklof. Entry and return times for semi-flows",
+      "url": "https://arxiv.org/abs/1605.02715"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

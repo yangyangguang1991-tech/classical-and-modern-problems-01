@@ -1,0 +1,40 @@
+{
+  "id": "PC-CMP-01-103",
+  "title": "Diverging detuning and three scales",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Weak potentials in two coupled half-chains"
+  ],
+  "summary": "Diverging detuning and approach to criticality give three limiting laws separated by a single scaled variable. Independent and identical controls agree at leading order. An implicit equation gives the transition function and the first correction at both ends.",
+  "sources": [
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "S. Longhi. Spectral singularities in a non-Hermitian Friedrichs-Fano-Anderson model",
+      "url": "https://arxiv.org/abs/1001.0964"
+    },
+    {
+      "name": "Wencai Liu. Criteria for embedded eigenvalues for discrete Schrödinger operators",
+      "url": "https://arxiv.org/abs/1805.02817"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

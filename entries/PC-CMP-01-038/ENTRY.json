@@ -1,0 +1,39 @@
+{
+  "id": "PC-CMP-01-038",
+  "title": "The deficit of an incomplete cover",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Root lattices and signed double errors"
+  ],
+  "summary": "For n at least five and group order coprime to six, a packing of signed cross-orbit sums leaves at least (n − 1)/5 nonzero elements uncovered. The proof counts overlap separately in the two families of translates.",
+  "sources": [
+    {
+      "name": "Mladen Kovačević. Sidon Sets, Difference Sets, and Codes in $A_n$ Lattices",
+      "url": "https://arxiv.org/abs/1409.5276"
+    },
+    {
+      "name": "Tao Zhang, Yanlu Lian and Gennian Ge. On lattice tilings of the integer lattice by limited magnitude error balls B(n,2,1,1)",
+      "url": "https://arxiv.org/abs/2301.05834"
+    },
+    {
+      "name": "Ka Hin Leung, Yue Zhou. No lattice tiling of $\\mathbb{Z}^n$ by Lee Sphere of radius 2",
+      "url": "https://arxiv.org/abs/1808.08520"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

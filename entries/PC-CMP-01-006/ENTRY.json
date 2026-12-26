@@ -1,0 +1,38 @@
+{
+  "id": "PC-CMP-01-006",
+  "title": "A uniform upper bound for Ruzsa windows",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Rainbow windows in finite geometry"
+  ],
+  "summary": "Every primitive exponential and nonzero slope over an odd prime field gives a collision by a length of order p to the power 13/14.",
+  "sources": [
+    {
+      "name": "Edgardo Roldán-Pensado, Miguel Raggi, Tania Garibay. Bounds for Sidon-Ramsey and van der Waerden numbers",
+      "url": "https://arxiv.org/abs/2611.41715"
+    },
+    {
+      "name": "André Weil. On Some Exponential Sums",
+      "url": "https://doi.org/10.1073/pnas.34.5.204"
+    },
+    {
+      "name": "Tomas Bayer, Tamás Mészáros, Lajos Rónyai and Tibor Szabó. Subgraphs of the projective norm graph",
+      "url": "https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/subgraphs-of-the-projective-norm-graph/0E40F7783A6A1E41E4D7285DCEDB6DDB"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

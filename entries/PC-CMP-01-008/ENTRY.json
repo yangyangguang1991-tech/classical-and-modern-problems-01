@@ -1,0 +1,38 @@
+{
+  "id": "PC-CMP-01-008",
+  "title": "Rainbow thresholds under sampling without replacement",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Rainbow windows in finite geometry"
+  ],
+  "summary": "Sampling positions without replacement gives a Poisson limit for undercovered centres and for successful exponential parameters. A large subfamily of projective designs has a separate threshold.",
+  "sources": [
+    {
+      "name": "Edgardo Roldán-Pensado, Miguel Raggi, Tania Garibay. Bounds for Sidon-Ramsey and van der Waerden numbers",
+      "url": "https://arxiv.org/abs/2611.41715"
+    },
+    {
+      "name": "Daniele Bartoli, Alexander A. Davydov, Massimo Giulietti, Stefano Marcugini, Fernanda Pambianco. On upper bounds on the smallest size of a saturating set in a projective plane",
+      "url": "https://arxiv.org/abs/1505.01426"
+    },
+    {
+      "name": "Zoltán Lóránt Nagy. Saturating sets in projective planes and hypergraph covers",
+      "url": "https://doi.org/10.1016/j.disc.2018.01.011"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

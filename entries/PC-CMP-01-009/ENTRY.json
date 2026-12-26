@@ -1,0 +1,34 @@
+{
+  "id": "PC-CMP-01-009",
+  "title": "Poisson limits for inequivalent Singer designs",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Rainbow windows in finite geometry"
+  ],
+  "summary": "For a shared uniform sample, the number of successful design and centre pairs converges to a Poisson variable in the critical window. The first-order critical length is the square root of eight times q times log q.",
+  "sources": [
+    {
+      "name": "Edgardo Roldán-Pensado, Miguel Raggi, Tania Garibay. Bounds for Sidon-Ramsey and van der Waerden numbers",
+      "url": "https://arxiv.org/abs/2611.41715"
+    },
+    {
+      "name": "H. Halberstam and R. R. Laxton. Perfect difference sets",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DD7FE75C88D6A8DA24DF43CBEACEC4F8/S2040618500034985a.pdf/perfect-difference-sets.pdf"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

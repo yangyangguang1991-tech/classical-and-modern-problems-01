@@ -1,0 +1,45 @@
+{
+  "id": "PC-CMP-01-078",
+  "title": "Lattice tilings and characters of order three",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Signed triple errors"
+  ],
+  "summary": "A lattice tiling exists exactly in dimensions one through three. In any higher-dimensional tiling the centres are equidistributed modulo three, with a boundary-order discrepancy in boxes.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Tao Zhang, Yanlu Lian and Gennian Ge. On lattice tilings of the integer lattice by limited magnitude error balls B(n,2,1,1)",
+      "url": "https://arxiv.org/abs/2301.05834"
+    },
+    {
+      "name": "Ang Xiao. On Lattice Tilings by Symmetric Limited Magnitude Error Balls: Q-polynomials and Ideal Characterization",
+      "url": "https://arxiv.org/abs/2611.02394"
+    },
+    {
+      "name": "Peter Horak, Dongryul Kim. Algebraic Method in Tilings",
+      "url": "https://arxiv.org/abs/1603.00051"
+    },
+    {
+      "name": "Rachel Greenfeld and Terence Tao. The structure of translational tilings in the integer lattice",
+      "url": "https://arxiv.org/abs/2010.03254"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

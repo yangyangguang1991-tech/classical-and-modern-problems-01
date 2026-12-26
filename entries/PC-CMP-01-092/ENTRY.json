@@ -1,0 +1,44 @@
+{
+  "id": "PC-CMP-01-092",
+  "title": "The maximal fraction of nonreal levels",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Boundary feedback in finite chains"
+  ],
+  "summary": "For every fixed positive potential width the largest nonreal fraction tends to one for every unequal pair of real end couplings, including one-way feedback. The total absolute imaginary part stays bounded. An additional small-threshold limit measures heights on the inverse-length scale.",
+  "sources": [
+    {
+      "name": "Artur Avila. On the spectrum and Lyapunov exponent of limit periodic Schrodinger operators",
+      "url": "https://arxiv.org/abs/0807.4339"
+    },
+    {
+      "name": "P. Wang, K. L. Zhang, Z. Song. Semi-localization transition driven by a single asymmetrical tunneling",
+      "url": "https://arxiv.org/abs/1909.02888"
+    },
+    {
+      "name": "Cui-Xian Guo, Xueliang Wang, Haiping Hu and Shu Chen. Accumulation of scale-free localized states induced by local non-Hermiticity",
+      "url": "https://doi.org/10.1103/PhysRevB.107.134121"
+    },
+    {
+      "name": "Thomas Chambrion. Periodic excitations of bilinear quantum systems",
+      "url": "https://arxiv.org/abs/1103.1130"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

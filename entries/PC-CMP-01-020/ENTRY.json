@@ -1,0 +1,35 @@
+{
+  "id": "PC-CMP-01-020",
+  "title": "The threshold near the complete graph",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Reconstruction from polynomial decks"
+  ],
+  "summary": "When the mean missing degree tends to zero, the first loss of uniqueness occurs at missing-edge probability of order n to the power minus 20/19. A pair of rooted trees produces the critical exchange.",
+  "sources": [
+    {
+      "name": "Lv, Wang and Zhang. Nearly Cospectral Graphs and the Polynomial Reconstruction Problem",
+      "url": "https://doi.org/10.37236/14650"
+    },
+    {
+      "name": "Elias M. Hagos. The characteristic polynomial of a graph is reconstructible from the characteristic polynomials of its vertex-deleted subgraphs and their complements",
+      "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v7i1r12"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "PC-CMP-01-011",
+  "title": "Incidence bounds and larger exact window calculations",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Rainbow windows in finite geometry"
+  ],
+  "summary": "Incidence counting excludes subplane covers. Exhaustive calculations give nine exponential maxima through prime 131071 and six projective maxima through order 257.",
+  "sources": [
+    {
+      "name": "Edgardo Roldán-Pensado, Miguel Raggi, Tania Garibay. Bounds for Sidon-Ramsey and van der Waerden numbers",
+      "url": "https://arxiv.org/abs/2611.41715"
+    },
+    {
+      "name": "Aart Blokhuis. On the size of a blocking set in PG(2,p)",
+      "url": "https://doi.org/10.1007/BF01305953"
+    },
+    {
+      "name": "A. A. Bruen. Blocking Sets in Finite Projective Planes",
+      "url": "https://doi.org/10.1137/0121041"
+    },
+    {
+      "name": "A. A. Davydov, S. Marcugini and F. Pambianco. On saturating sets in projective spaces",
+      "url": "https://doi.org/10.1016/S0097-3165(03)00052-9"
+    },
+    {
+      "name": "Stephen D. Cohen and Mateja Prešern. Primitive finite field elements with prescribed trace",
+      "url": "https://researchportal.hw.ac.uk/en/publications/primitive-finite-field-elements-with-prescribed-trace/"
+    },
+    {
+      "name": "Zoltán Lóránt Nagy. Saturating sets in projective planes and hypergraph covers",
+      "url": "https://doi.org/10.1016/j.disc.2018.01.011"
+    },
+    {
+      "name": "Tamás Szőnyi. Blocking Sets in Desarguesian Affine and Projective Planes",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1071579796901768"
+    },
+    {
+      "name": "A. Blokhuis, L. Lovász, L. Storme and T. Szőnyi. On multiple blocking sets in Galois planes",
+      "url": "https://cage.ugent.be/geometry/Files/41/artblokhuislovaszstormeszonyi.pdf"
+    },
+    {
+      "name": "Simeon Ball. On small complete arcs in a finite plane",
+      "url": "https://web.mat.upc.edu/simeon.michael.ball/complete.pdf"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

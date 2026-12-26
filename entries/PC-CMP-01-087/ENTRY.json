@@ -1,0 +1,44 @@
+{
+  "id": "PC-CMP-01-087",
+  "title": "Uniform tolerance for real diagonal potentials",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Boundary feedback in finite chains"
+  ],
+  "summary": "For a single directed feedback entry, the uniform real-spectrum radius has exponential rate arcosh(1 + W/2). A periodic potential gives a joint limiting law within the open bands. Even a cyclic change of the site at which the path is cut can change the limiting nonreal fraction.",
+  "sources": [
+    {
+      "name": "Ilya Goldsheid, Sasha Sodin. Real eigenvalues in the non-Hermitian Anderson model",
+      "url": "https://arxiv.org/abs/1707.02181"
+    },
+    {
+      "name": "Xueyin Wang, Zhenfu Wang, Jiangong You, Qi Zhou. Spectrum of Hatano-Nelson model with strictly ergodic potentials",
+      "url": "https://arxiv.org/abs/2311.09899"
+    },
+    {
+      "name": "Mark S. Ashbaugh, Evans M. Harrell II and Roman Svirsky. On minimal and maximal eigenvalue gaps and their causes",
+      "url": "https://msp.org/pjm/1991/147-1/pjm-v147-n1-p01-s.pdf"
+    },
+    {
+      "name": "Evgeny Korotyaev, Anton Kutsenko. Marchenko-Ostrovski mappings for periodic Jacobi matrices",
+      "url": "https://arxiv.org/abs/0710.2833"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

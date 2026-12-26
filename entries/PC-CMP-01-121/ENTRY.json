@@ -1,0 +1,60 @@
+{
+  "id": "PC-CMP-01-121",
+  "title": "Logarithmic counts of critical encounters",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Metric laws for spectral switching"
+  ],
+  "summary": "For almost every coupling, each prescribed pair of residues modulo q contributes the interval length times log K divided by q squared to leading order. We prove the necessary curve count for arbitrary continuously differentiable offsets.",
+  "sources": [
+    {
+      "name": "Balázs Hetényi and Balázs Dóra. Localized states and skin effect around non-Hermitian impurities in tight-binding models",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/xbj1-hfyf"
+    },
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "Illya M. Karabash, Olga M. Logachova, Ievgen V. Verbytskyi. Nonlinear bang-bang eigenproblems and optimization of resonances in layered cavities",
+      "url": "https://arxiv.org/abs/1508.04706"
+    },
+    {
+      "name": "Illya M. Karabash, Herbert Koch, Ievgen V. Verbytskyi. Pareto optimization of resonances and minimum-time control",
+      "url": "https://arxiv.org/abs/1808.09186"
+    },
+    {
+      "name": "Krzysztof Frączek, Ronggang Shi, Corinna Ulcigrai. Genericity on curves and applications: pseudo-integrable billiards, Eaton lenses and gap distributions",
+      "url": "https://arxiv.org/abs/1508.03946"
+    },
+    {
+      "name": "Anish Ghosh, Dubi Kelmer, Shucheng Yu. Effective density for inhomogeneous quadratic forms I: generic forms and fixed shifts",
+      "url": "https://arxiv.org/abs/1911.04739"
+    },
+    {
+      "name": "Dmitry Kleinbock, Ronggang Shi, Barak Weiss. Pointwise equidistribution with an error rate and with respect to unbounded functions",
+      "url": "https://arxiv.org/abs/1505.06717"
+    },
+    {
+      "name": "Carl Ludwig Siegel. A Mean Value Theorem in Geometry of Numbers",
+      "url": "https://doi.org/10.2307/1969027"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

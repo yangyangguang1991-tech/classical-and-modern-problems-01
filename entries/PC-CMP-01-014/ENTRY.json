@@ -1,0 +1,58 @@
+{
+  "id": "PC-CMP-01-014",
+  "title": "Arithmetic filters for the missing constant",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Reconstruction from polynomial decks"
+  ],
+  "summary": "A square test recovers the missing integer constant in an eleven-vertex example. A monotonicity condition on positive square roots of the cards gives a separate uniqueness criterion.",
+  "sources": [
+    {
+      "name": "Thomás Jung Spier. Efficient reconstruction of the characteristic polynomial",
+      "url": "https://arxiv.org/abs/2503.17853"
+    },
+    {
+      "name": "Lv, Wang and Zhang. Nearly Cospectral Graphs and the Polynomial Reconstruction Problem",
+      "url": "https://doi.org/10.37236/14650"
+    },
+    {
+      "name": "Seven and Ünal. Congruence invariants of matrix mutation",
+      "url": "https://doi.org/10.1016/j.jpaa.2025.107920"
+    },
+    {
+      "name": "A. E. Brouwer. Numbers of characteristic polynomials and cospectral graphs for A",
+      "url": "https://aeb.win.tue.nl/graphs/cospectral/cospectralA.html"
+    },
+    {
+      "name": "Alexander Farrugia. Recovering the characteristic polynomial of a graph from entries of the adjugate matrix",
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/137225/1/Recovering_the_characteristic_polynomial_of_a_graph_from_entries_of_the_adjugate_matrix%282022%29.pdf"
+    },
+    {
+      "name": "Irene Sciriha. Polynomial reconstruction. Old and new techniques",
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/28359/1/Polynomial_reconstruction_old_and_new_techniques_2002.pdf"
+    },
+    {
+      "name": "MIT 18.785, Lecture 28. Global class field theory and the Chebotarev density theorem",
+      "url": "https://math.mit.edu/classes/18.785/2021fa/LectureNotes28.pdf"
+    },
+    {
+      "name": "Sciriha and Stanić. The polynomial reconstruction problem. The first 50 years",
+      "url": "https://doi.org/10.1016/j.disc.2023.113349"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

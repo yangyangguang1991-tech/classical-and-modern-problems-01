@@ -1,0 +1,40 @@
+{
+  "id": "PC-CMP-01-101",
+  "title": "The weak-coupling slope at finite detuning",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Weak potentials in two coupled half-chains"
+  ],
+  "summary": "At each fixed detuning the optimized height has an explicit weak-coupling slope and a cubic error estimate. The optimal limiting control changes exactly once from a locked tail to a rotating cycle as absolute detuning increases.",
+  "sources": [
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "S. Longhi. Spectral singularities in a non-Hermitian Friedrichs-Fano-Anderson model",
+      "url": "https://arxiv.org/abs/1001.0964"
+    },
+    {
+      "name": "Wencai Liu. Criteria for embedded eigenvalues for discrete Schrödinger operators",
+      "url": "https://arxiv.org/abs/1805.02817"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

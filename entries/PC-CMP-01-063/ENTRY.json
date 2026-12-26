@@ -1,0 +1,35 @@
+{
+  "id": "PC-CMP-01-063",
+  "title": "Pointwise rigidity in dimension twenty-three",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "Every centre of every one-sided triple-error tiling in dimension 23 has normal compensation groups. A single switching layer tests the translation identities, allowing removal of deviations even at zero density.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Yuri Bazlov. MATH32031 Coding Theory, Week 10. Golay codes and classification of perfect codes",
+      "url": "https://personalpages.manchester.ac.uk/staff/yuri.bazlov/code/notes/lecnotes.pdf#page=102"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

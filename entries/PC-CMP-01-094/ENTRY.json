@@ -1,0 +1,36 @@
+{
+  "id": "PC-CMP-01-094",
+  "title": "A variational problem on two half-chains",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Weak potentials in two coupled half-chains"
+  ],
+  "summary": "The maximal height has a limit described by two independent half-line surface functions. We give the critical variational constant, the supercritical quadratic correction, bounds of linear order at fixed subcritical coupling and an expansion through inverse fourth order for large potential width.",
+  "sources": [
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "S. Longhi. Spectral singularities in a non-Hermitian Friedrichs-Fano-Anderson model",
+      "url": "https://arxiv.org/abs/1001.0964"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

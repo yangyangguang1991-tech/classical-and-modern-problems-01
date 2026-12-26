@@ -1,0 +1,31 @@
+{
+  "id": "PC-CMP-01-019",
+  "title": "The first obstruction in sparse forests",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Reconstruction from polynomial decks"
+  ],
+  "summary": "At vanishing mean degree the first transition for reconstruction of the graph occurs at edge probability of order n to the power minus 11/10. The critical success probability is the probability of at most one occurrence of an explicit tree in the limiting Poisson law.",
+  "sources": [
+    {
+      "name": "Dragan Stevanović and Vladimir Brankov. Some trees characterized by eigenvalues and angles",
+      "url": "https://doiserbia.nb.rs/img/doi/0350-1302/2006/0350-13020693019S.pdf"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

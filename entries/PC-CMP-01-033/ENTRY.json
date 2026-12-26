@@ -1,0 +1,51 @@
+{
+  "id": "PC-CMP-01-033",
+  "title": "Order-dependent bounds for finite abelian groups",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Enumerating Sidon sets"
+  ],
+  "summary": "Five upper bounds for the number of Sidon subsets depend on the divisors of the group order. The first four are sharp along cyclic orders. Even on odd cyclic orders the normalized logarithm has no limit.",
+  "sources": [
+    {
+      "name": "Tianchi Yang. Hypergraph containers with deferred constraints",
+      "url": "https://arxiv.org/abs/2611.39808"
+    },
+    {
+      "name": "Marcelo Campos, Wojciech Samotij. Towards an optimal hypergraph container lemma",
+      "url": "https://arxiv.org/abs/2408.06617"
+    },
+    {
+      "name": "Sean Eberhard, Freddie Manners. The apparent structure of dense Sidon sets",
+      "url": "https://arxiv.org/abs/2107.05744"
+    },
+    {
+      "name": "László Babai and Vera T. Sós. Sidon Sets in Groups and Induced Subgraphs of Cayley Graphs",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0195669885800019"
+    },
+    {
+      "name": "Matt DeVos. A short proof of Kneser's addition theorem for abelian groups",
+      "url": "https://arxiv.org/abs/1303.3539"
+    },
+    {
+      "name": "James Singer. A theorem in finite projective geometry and some applications to number theory",
+      "url": "https://doi.org/10.2307/1990067"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

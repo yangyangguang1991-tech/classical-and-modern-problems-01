@@ -1,0 +1,63 @@
+{
+  "id": "PC-CMP-01-025",
+  "title": "A separation between intervals and arbitrary point sets",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Sidon extraction and partitions"
+  ],
+  "summary": "The shortest interval containing I disjoint J-mark rulers has leading length the larger of IJ and J squared, uniformly in I. For arbitrary sets the leading lower bound is strictly larger throughout a linear range of I.",
+  "sources": [
+    {
+      "name": "Baoxin Xiu, Changjun Fan and Meilian Liang. On Disjoint Golomb Rulers",
+      "url": "https://arxiv.org/abs/1405.4535"
+    },
+    {
+      "name": "Xiaodong Xu, Baoxin Xiu, Changjun Fan, Meilian Liang. Some constructive results on Disjoint Golomb Rulers",
+      "url": "https://arxiv.org/abs/2409.14409"
+    },
+    {
+      "name": "Shubham Milind Phal and Gemini. A Counterexample to the Disjoint Golomb Rulers Conjecture",
+      "url": "https://github.com/shubhamphal/disjoint-golomb-rulers/tree/c7df4fb2d6af9b8b22d63577065eb4e2b9681d49"
+    },
+    {
+      "name": "Tyler B. Hughes. Disjoint Golomb Rulers Conjecture (H(I, J) = Y(I, J)): Counterexample at (1, 10) and Independent Confirmation at (2, 9)",
+      "url": "https://hexagonmath.org/2612.04458v1"
+    },
+    {
+      "name": "Yoshiharu Kohayakawa, Sang June Lee, Vojtěch Rödl and Wojciech Samotij. The number of Sidon sets and the maximum size of Sidon sets contained in a sparse random set of integers",
+      "url": "https://www.math.tau.ac.il/~samotij/papers/Sidon.pdf"
+    },
+    {
+      "name": "David Saxton, Andrew Thomason. Hypergraph containers",
+      "url": "https://arxiv.org/abs/1204.6595"
+    },
+    {
+      "name": "Tianchi Yang. Hypergraph containers with deferred constraints",
+      "url": "https://arxiv.org/abs/2611.39808"
+    },
+    {
+      "name": "Daniel Carter, Kevin O'Bryant, Terence Tao. On the diameter and distribution of Sidon sets",
+      "url": "https://arxiv.org/abs/2610.36207"
+    },
+    {
+      "name": "Imre Ruzsa. Solving a linear equation in a set of integers I",
+      "url": "https://doi.org/10.4064/aa-65-3-259-282"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

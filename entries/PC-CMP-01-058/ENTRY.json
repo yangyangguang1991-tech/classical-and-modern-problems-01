@@ -1,0 +1,51 @@
+{
+  "id": "PC-CMP-01-058",
+  "title": "Prime multiplicities in elimination",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "A Laurent polynomial vanishing on all prime-power zeros for one prime retains the entire multiplicity of that prime at the identity. This excludes dimensions 145 and 3626 for one-sided triple errors.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Peter Horak, Dongryul Kim. Algebraic Method in Tilings",
+      "url": "https://arxiv.org/abs/1603.00051"
+    },
+    {
+      "name": "Rachel Greenfeld and Terence Tao. The structure of translational tilings in the integer lattice",
+      "url": "https://arxiv.org/abs/2010.03254"
+    },
+    {
+      "name": "T. Y. Lam, K. H. Leung. On vanishing sums for roots of unity",
+      "url": "https://arxiv.org/abs/math/9511209"
+    },
+    {
+      "name": "Jan-Hendrik Evertse, Kálmán Győry, Cameron L. Stewart. Mahler's work on Diophantine equations and subsequent developments",
+      "url": "https://arxiv.org/abs/1806.00355"
+    },
+    {
+      "name": "Michael A. Bennett and Ákos Pintér. Intersections of recurrence sequences, Theorem 2.1",
+      "url": "https://personal.math.ubc.ca/~bennett/BePi-PAMS-2015.pdf#page=4"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

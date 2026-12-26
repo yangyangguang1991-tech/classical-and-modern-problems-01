@@ -1,0 +1,47 @@
+{
+  "id": "PC-CMP-01-055",
+  "title": "Finiteness for one-sided triple errors",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "One-sided triple-error tilings with arbitrary centres can occur in only finitely many dimensions. In the quadratic factor of the ball volume the only possible primes are 2, 3, 23 and 59.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Peter Horak, Dongryul Kim. Algebraic Method in Tilings",
+      "url": "https://arxiv.org/abs/1603.00051"
+    },
+    {
+      "name": "Rachel Greenfeld and Terence Tao. The structure of translational tilings in the integer lattice",
+      "url": "https://arxiv.org/abs/2010.03254"
+    },
+    {
+      "name": "T. Y. Lam, K. H. Leung. On vanishing sums for roots of unity",
+      "url": "https://arxiv.org/abs/math/9511209"
+    },
+    {
+      "name": "Jan-Hendrik Evertse, Kálmán Győry, Cameron L. Stewart. Mahler's work on Diophantine equations and subsequent developments",
+      "url": "https://arxiv.org/abs/1806.00355"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

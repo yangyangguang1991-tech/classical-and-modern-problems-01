@@ -1,0 +1,44 @@
+{
+  "id": "PC-CMP-01-098",
+  "title": "Subcritical peaks close to the transition",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Weak potentials in two coupled half-chains"
+  ],
+  "summary": "At every fixed subcritical coupling the optimized large-detuning height has an explicit positive inverse-square gap from its limit. Equal arms suffice at large detuning. Near critical coupling a comparison argument excludes every finite detuning from global optimality.",
+  "sources": [
+    {
+      "name": "Yury Arlinskii, Eduard Tsekanovskii. Non-self-adjoint Jacobi matrices with rank one imaginary part",
+      "url": "https://arxiv.org/abs/math/0602033"
+    },
+    {
+      "name": "S. Longhi. Spectral singularities in a non-Hermitian Friedrichs-Fano-Anderson model",
+      "url": "https://arxiv.org/abs/1001.0964"
+    },
+    {
+      "name": "Wencai Liu. Criteria for embedded eigenvalues for discrete Schrödinger operators",
+      "url": "https://arxiv.org/abs/1805.02817"
+    },
+    {
+      "name": "Chiu-Yen Kao, Braxton Osting. Extremal Spectral Gaps for Periodic Schrödinger Operators",
+      "url": "https://arxiv.org/abs/1805.04210"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Numerical Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

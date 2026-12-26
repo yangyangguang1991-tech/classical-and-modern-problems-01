@@ -1,0 +1,39 @@
+{
+  "id": "PC-CMP-01-041",
+  "title": "Two signed unit errors with arbitrary centres",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Root lattices and signed double errors"
+  ],
+  "summary": "For arbitrary centre sets the signed double-error ball tiles the integer lattice in dimensions at least two exactly in dimensions two and eleven.",
+  "sources": [
+    {
+      "name": "Tao Zhang, Yanlu Lian and Gennian Ge. On lattice tilings of the integer lattice by limited magnitude error balls B(n,2,1,1)",
+      "url": "https://arxiv.org/abs/2301.05834"
+    },
+    {
+      "name": "Peter Horak, Dongryul Kim. 50 Years of the Golomb--Welch Conjecture",
+      "url": "https://arxiv.org/abs/1706.03589"
+    },
+    {
+      "name": "Raymond Hill. A First Course in Coding Theory, Chapter 12, Theorem 12.21",
+      "url": "https://sites.math.rutgers.edu/~zeilberg/akherim/RHcoding.pdf#page=168"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

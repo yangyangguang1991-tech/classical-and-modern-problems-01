@@ -1,0 +1,79 @@
+{
+  "id": "PC-CMP-01-069",
+  "title": "Classification of perfect restricted bases",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "We classify the groups, labelled kernels and automorphism orbits of perfect restricted bases. In the full-cube range the kernels are in equivariant bijection with labelled directed acyclic graphs.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Yuri Bazlov. MATH32031 Coding Theory, Week 10. Golay codes and classification of perfect codes",
+      "url": "https://personalpages.manchester.ac.uk/staff/yuri.bazlov/code/notes/lecnotes.pdf#page=102"
+    },
+    {
+      "name": "Béla Bajnok, Connor Berson and Hoang Anh Just. On Perfect Bases in Finite Abelian Groups",
+      "url": "https://arxiv.org/abs/2211.13675"
+    },
+    {
+      "name": "trureturing. A Golay quotient and the perfect restricted basis classification",
+      "url": "https://www.trureturing.org/research/bajnok-2022-perfect-restricted-bases-conjecture-22-golay/"
+    },
+    {
+      "name": "Béla Bajnok. A Walk Through Some Newer Parts of Additive Combinatorics",
+      "url": "https://arxiv.org/abs/2211.01893"
+    },
+    {
+      "name": "M. R. Best. On the existence of perfect codes. Final page, Lemma 4",
+      "url": "https://ir.cwi.nl/pub/7422/7422D.pdf#page=32"
+    },
+    {
+      "name": "Olof Heden. A survey of perfect codes",
+      "url": "https://www.aimsciences.org/article/doi/10.3934/amc.2008.2.223"
+    },
+    {
+      "name": "P. Delsarte and J. M. Goethals. Unrestricted codes with the Golay parameters are unique",
+      "url": "https://doi.org/10.1016/0012-365X(75)90047-3"
+    },
+    {
+      "name": "Eric W. Weisstein. Mathieu Group M23. MathWorld",
+      "url": "https://mathworld.wolfram.com/MathieuGroupM23.html"
+    },
+    {
+      "name": "Joshua Evan Greene and Brendan Owens. Alternating links, rational balls, and cube tilings",
+      "url": "https://arxiv.org/abs/2212.06248"
+    },
+    {
+      "name": "trureturing. Perfect restricted bases of size s + 1 force cyclicity",
+      "url": "https://www.trureturing.org/research/bajnok-berson-just-2022-perfect-restricted-bases-question-6/"
+    },
+    {
+      "name": "James H. Schmerl. Tiling space with notched cubes",
+      "url": "https://dblp.org/rec/journals/dm/Schmerl94"
+    },
+    {
+      "name": "Mihalis N. Kolountzakis. Lattice Tilings by Cubes: Whole, Notched and Extended",
+      "url": "https://eigen-space.org/mk/ps/notch.pdf#page=9"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

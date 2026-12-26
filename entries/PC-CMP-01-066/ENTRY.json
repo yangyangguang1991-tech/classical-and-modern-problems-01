@@ -1,0 +1,59 @@
+{
+  "id": "PC-CMP-01-066",
+  "title": "A period census for one-sided triple errors",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "We count all centre sets for one-sided triple-error balls with arbitrary prescribed rectangular periods in every dimension. In dimension three the count includes nonlayered tilings whose supports need not fill their projection rectangles.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Yuri Bazlov. MATH32031 Coding Theory, Week 10. Golay codes and classification of perfect codes",
+      "url": "https://personalpages.manchester.ac.uk/staff/yuri.bazlov/code/notes/lecnotes.pdf#page=102"
+    },
+    {
+      "name": "Béla Bajnok, Connor Berson and Hoang Anh Just. On Perfect Bases in Finite Abelian Groups",
+      "url": "https://arxiv.org/abs/2211.13675"
+    },
+    {
+      "name": "P. Delsarte and J. M. Goethals. Unrestricted codes with the Golay parameters are unique",
+      "url": "https://doi.org/10.1016/0012-365X(75)90047-3"
+    },
+    {
+      "name": "Eric W. Weisstein. Mathieu Group M23. MathWorld",
+      "url": "https://mathworld.wolfram.com/MathieuGroupM23.html"
+    },
+    {
+      "name": "Magdalena Łysakowska. The structure of cube tilings",
+      "url": "https://ajc.maths.uq.edu.au/pdf/81/ajc_v81_p283.pdf"
+    },
+    {
+      "name": "James H. Schmerl. Tiling space with notched cubes",
+      "url": "https://dblp.org/rec/journals/dm/Schmerl94"
+    },
+    {
+      "name": "Mihalis N. Kolountzakis. Lattice Tilings by Cubes: Whole, Notched and Extended",
+      "url": "https://eigen-space.org/mk/ps/notch.pdf#page=9"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "PC-CMP-01-005",
+  "title": "A density-one gain for Ruzsa windows",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Rainbow windows in finite geometry"
+  ],
+  "summary": "The sufficient length improves by exactly two for primes of relative density one. An integer enumeration gives the distribution of improvements through one million.",
+  "sources": [
+    {
+      "name": "Edgardo Roldán-Pensado, Miguel Raggi, Tania Garibay. Bounds for Sidon-Ramsey and van der Waerden numbers",
+      "url": "https://arxiv.org/abs/2611.41715"
+    },
+    {
+      "name": "Francesco Pappalardi. On the Order of Finitely Generated Subgroups of Q* (mod p) and Divisors of p−1",
+      "url": "https://doi.org/10.1006/jnth.1996.0044"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "PC-CMP-01-001",
+  "title": "Secants and rainbow intervals in a Singer cycle",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Rainbow windows in finite geometry"
+  ],
+  "summary": "The dual blocking bound gives a count of starting indices for a prescribed step. Trace-zero generators improve the guaranteed length by a logarithmic term at fixed characteristic.",
+  "sources": [
+    {
+      "name": "Edgardo Roldán-Pensado, Miguel Raggi, Tania Garibay. Bounds for Sidon-Ramsey and van der Waerden numbers",
+      "url": "https://arxiv.org/abs/2611.41715"
+    },
+    {
+      "name": "Aart Blokhuis. On the size of a blocking set in PG(2,p)",
+      "url": "https://doi.org/10.1007/BF01305953"
+    },
+    {
+      "name": "A. A. Bruen. Blocking Sets in Finite Projective Planes",
+      "url": "https://doi.org/10.1137/0121041"
+    },
+    {
+      "name": "A. A. Davydov, S. Marcugini and F. Pambianco. On saturating sets in projective spaces",
+      "url": "https://doi.org/10.1016/S0097-3165(03)00052-9"
+    },
+    {
+      "name": "Stephen D. Cohen and Mateja Prešern. Primitive finite field elements with prescribed trace",
+      "url": "https://researchportal.hw.ac.uk/en/publications/primitive-finite-field-elements-with-prescribed-trace/"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

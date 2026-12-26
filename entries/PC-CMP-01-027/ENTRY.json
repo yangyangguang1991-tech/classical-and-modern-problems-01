@@ -1,0 +1,39 @@
+{
+  "id": "PC-CMP-01-027",
+  "title": "A price bound for exact Sidon partitions",
+  "type": "Problem",
+  "origin": "Reformulation",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Sidon extraction and partitions"
+  ],
+  "summary": "A capacity identity and an average-price bound give a complete decision procedure for partitioning a finite interval into a prescribed number of Sidon classes.",
+  "sources": [
+    {
+      "name": "Edgardo Roldán-Pensado, Miguel Raggi, Tania Garibay. Bounds for Sidon-Ramsey and van der Waerden numbers",
+      "url": "https://arxiv.org/abs/2611.41715"
+    },
+    {
+      "name": "Yang-Guang Yang. The eight- and nine-colour Sidon-Ramsey numbers",
+      "url": "https://hexagonmath.org/2612.05269v2"
+    },
+    {
+      "name": "Yang-Guang Yang. Exact certificates for modular Sidon-Ramsey numbers, cyclic lifts and anti-Ramsey partitions",
+      "url": "https://hexagonmath.org/2612.07030v1"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

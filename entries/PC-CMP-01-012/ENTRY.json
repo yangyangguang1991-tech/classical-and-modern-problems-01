@@ -1,0 +1,42 @@
+{
+  "id": "PC-CMP-01-012",
+  "title": "Odd cofactors and the constant coefficient",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Reconstruction from polynomial decks"
+  ],
+  "summary": "The three deck tests determine a residue in odd order. The universal complement moduli are exactly two and four.",
+  "sources": [
+    {
+      "name": "Thomás Jung Spier. Efficient reconstruction of the characteristic polynomial",
+      "url": "https://arxiv.org/abs/2503.17853"
+    },
+    {
+      "name": "Lv, Wang and Zhang. Nearly Cospectral Graphs and the Polynomial Reconstruction Problem",
+      "url": "https://doi.org/10.37236/14650"
+    },
+    {
+      "name": "Seven and Ünal. Congruence invariants of matrix mutation",
+      "url": "https://doi.org/10.1016/j.jpaa.2025.107920"
+    },
+    {
+      "name": "A. E. Brouwer. Numbers of characteristic polynomials and cospectral graphs for A",
+      "url": "https://aeb.win.tue.nl/graphs/cospectral/cospectralA.html"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "PC-CMP-01-029",
+  "title": "A variational formula at constant density",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Enumerating Sidon sets"
+  ],
+  "summary": "At fixed positive density the maximum Sidon subset in a random interval has an explicit block-size variational limit with exponential concentration. As a consequence, the asymptotic upper coefficient for guaranteed extraction is at most 0.638172686339.",
+  "sources": [
+    {
+      "name": "Shubham Milind Phal and Gemini. An Upper Bound Below the Square Root of N for Guaranteed Sidon Subsets of N-Element Sets",
+      "url": "https://github.com/shubhamphal/erdos-530/blob/42a01f6ba4fe9d8134a17976e3aaf5e70c28b0b6/paper/erdos_530.tex"
+    },
+    {
+      "name": "Yoshiharu Kohayakawa, Sang June Lee, Vojtěch Rödl and Wojciech Samotij. The number of Sidon sets and the maximum size of Sidon sets contained in a sparse random set of integers",
+      "url": "https://www.math.tau.ac.il/~samotij/papers/Sidon.pdf"
+    },
+    {
+      "name": "David Saxton, Andrew Thomason. Hypergraph containers",
+      "url": "https://arxiv.org/abs/1204.6595"
+    },
+    {
+      "name": "Tianchi Yang. Hypergraph containers with deferred constraints",
+      "url": "https://arxiv.org/abs/2611.39808"
+    },
+    {
+      "name": "Imre Ruzsa. Solving a linear equation in a set of integers I",
+      "url": "https://doi.org/10.4064/aa-65-3-259-282"
+    },
+    {
+      "name": "Baoxin Xiu, Changjun Fan and Meilian Liang. On Disjoint Golomb Rulers",
+      "url": "https://arxiv.org/abs/1405.4535"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

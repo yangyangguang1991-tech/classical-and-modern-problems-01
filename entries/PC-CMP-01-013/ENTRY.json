@@ -1,0 +1,34 @@
+{
+  "id": "PC-CMP-01-013",
+  "title": "Reconstruction of the characteristic polynomial modulo four",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Reconstruction from polynomial decks"
+  ],
+  "summary": "The multiset of integral vertex-deleted polynomials determines every coefficient of the original and complementary characteristic polynomials modulo four.",
+  "sources": [
+    {
+      "name": "Thomás Jung Spier. Efficient reconstruction of the characteristic polynomial",
+      "url": "https://arxiv.org/abs/2503.17853"
+    },
+    {
+      "name": "Lv, Wang and Zhang. Nearly Cospectral Graphs and the Polynomial Reconstruction Problem",
+      "url": "https://doi.org/10.37236/14650"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

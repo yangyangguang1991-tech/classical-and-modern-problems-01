@@ -1,0 +1,41 @@
+{
+  "id": "PC-CMP-01-031",
+  "title": "Uniform estimates at decreasing density",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Enumerating Sidon sets"
+  ],
+  "summary": "When the retention probability times log M divided by log log M tends to infinity, the largest Sidon subset satisfies a uniform block-size formula with exponential tails on the scale of the square root of the expected sample size.",
+  "sources": [
+    {
+      "name": "Yoshiharu Kohayakawa, Sang June Lee, Vojtěch Rödl and Wojciech Samotij. The number of Sidon sets and the maximum size of Sidon sets contained in a sparse random set of integers",
+      "url": "https://www.math.tau.ac.il/~samotij/papers/Sidon.pdf"
+    },
+    {
+      "name": "Tianchi Yang. Hypergraph containers with deferred constraints",
+      "url": "https://arxiv.org/abs/2611.39808"
+    },
+    {
+      "name": "Marcelo Campos, Wojciech Samotij. Towards an optimal hypergraph container lemma",
+      "url": "https://arxiv.org/abs/2408.06617"
+    },
+    {
+      "name": "Imre Ruzsa. Solving a linear equation in a set of integers I",
+      "url": "https://doi.org/10.4064/aa-65-3-259-282"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "PC-CMP-01-030",
+  "title": "The Sidon partition function with random weights",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Enumerating Sidon sets"
+  ],
+  "summary": "Independent bounded weights give explicit variational limits for the logarithm of the Sidon partition function and the largest attainable weight. For random deletion the two orders of averaging differ strictly. A truncation argument rules out a universal Euclidean-norm guarantee.",
+  "sources": [
+    {
+      "name": "Yoshiharu Kohayakawa, Sang June Lee, Vojtěch Rödl and Wojciech Samotij. The number of Sidon sets and the maximum size of Sidon sets contained in a sparse random set of integers",
+      "url": "https://www.math.tau.ac.il/~samotij/papers/Sidon.pdf"
+    },
+    {
+      "name": "David Saxton, Andrew Thomason. Hypergraph containers",
+      "url": "https://arxiv.org/abs/1204.6595"
+    },
+    {
+      "name": "Tianchi Yang. Hypergraph containers with deferred constraints",
+      "url": "https://arxiv.org/abs/2611.39808"
+    },
+    {
+      "name": "Imre Ruzsa. Solving a linear equation in a set of integers I",
+      "url": "https://doi.org/10.4064/aa-65-3-259-282"
+    },
+    {
+      "name": "sidon-palomar project. Affine compression and largest Sidon subsets. Research report and proof audit",
+      "url": "https://github.com/xinjiegit/sidon-palomar/blob/7a3e0ae77a4c83935bb146577005ef71b738f3b7/docs/research-report.tex"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

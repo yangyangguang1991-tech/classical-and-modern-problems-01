@@ -1,0 +1,47 @@
+{
+  "id": "PC-CMP-01-043",
+  "title": "Counting signed double-error tilings",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Root lattices and signed double errors"
+  ],
+  "summary": "Dimension eleven has 153,001,820,160 centre sets, 147,087,360 translation classes and four classes under translations and signed coordinate permutations. Dimension two admits arbitrary sequences of strip offsets.",
+  "sources": [
+    {
+      "name": "Tao Zhang, Yanlu Lian and Gennian Ge. On lattice tilings of the integer lattice by limited magnitude error balls B(n,2,1,1)",
+      "url": "https://arxiv.org/abs/2301.05834"
+    },
+    {
+      "name": "Peter Horak, Dongryul Kim. 50 Years of the Golomb--Welch Conjecture",
+      "url": "https://arxiv.org/abs/1706.03589"
+    },
+    {
+      "name": "Raymond Hill. A First Course in Coding Theory, Chapter 12, Theorem 12.21",
+      "url": "https://sites.math.rutgers.edu/~zeilberg/akherim/RHcoding.pdf#page=168"
+    },
+    {
+      "name": "Rachel Greenfeld and Terence Tao. The structure of translational tilings in the integer lattice",
+      "url": "https://arxiv.org/abs/2010.03254"
+    },
+    {
+      "name": "P. Delsarte and J. M. Goethals. Unrestricted codes with the Golay parameters are unique",
+      "url": "https://doi.org/10.1016/0012-365X(75)90047-3"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

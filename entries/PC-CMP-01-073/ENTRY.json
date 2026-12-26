@@ -1,0 +1,55 @@
+{
+  "id": "PC-CMP-01-073",
+  "title": "All admissible dimensions for one-sided unit errors",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "For radius one all dimensions admit integer tilings by one-sided unit errors. At larger radii s the possible dimensions are those at most s + 1, the repetition length 2s + 1 and the single Golay case of 23 coordinates at radius three. The centres need not be a lattice.",
+  "sources": [
+    {
+      "name": "Hengjia Wei, Moshe Schwartz. On Tilings of Asymmetric Limited-Magnitude Balls",
+      "url": "https://arxiv.org/abs/2006.00198"
+    },
+    {
+      "name": "Yuri Bazlov. MATH32031 Coding Theory, Week 10. Golay codes and classification of perfect codes",
+      "url": "https://personalpages.manchester.ac.uk/staff/yuri.bazlov/code/notes/lecnotes.pdf#page=102"
+    },
+    {
+      "name": "Béla Bajnok, Connor Berson and Hoang Anh Just. On Perfect Bases in Finite Abelian Groups",
+      "url": "https://arxiv.org/abs/2211.13675"
+    },
+    {
+      "name": "Peter Horak, Dongryul Kim. Algebraic Method in Tilings",
+      "url": "https://arxiv.org/abs/1603.00051"
+    },
+    {
+      "name": "Rachel Greenfeld and Terence Tao. The structure of translational tilings in the integer lattice",
+      "url": "https://arxiv.org/abs/2010.03254"
+    },
+    {
+      "name": "M. R. Best. On the existence of perfect codes. Final page, Lemma 4",
+      "url": "https://ir.cwi.nl/pub/7422/7422D.pdf#page=32"
+    },
+    {
+      "name": "Olof Heden. A survey of perfect codes",
+      "url": "https://www.aimsciences.org/article/doi/10.3934/amc.2008.2.223"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "PC-CMP-01-136",
+  "title": "Long gaps for intervals just below unit length",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Long gaps in affine lattices"
+  ],
+  "summary": "For positive widths between two fifths and three fifths and total length at least 0.99 but below one, the leading exponential tail acquires a linear prefactor. We evaluate it as a one-dimensional integral.",
+  "sources": [
+    {
+      "name": "Carl Ludwig Siegel. A Mean Value Theorem in Geometry of Numbers",
+      "url": "https://doi.org/10.2307/1969027"
+    },
+    {
+      "name": "Jens Marklof. Entry and return times for semi-flows",
+      "url": "https://arxiv.org/abs/1605.02715"
+    },
+    {
+      "name": "Nicolas Chevallier. The natural extension of the Gauss map and the Hermite best approximations",
+      "url": "https://www.numdam.org/articles/10.5802/jtnb.1219/"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

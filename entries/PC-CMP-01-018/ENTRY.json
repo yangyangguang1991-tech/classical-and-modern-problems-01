@@ -1,0 +1,47 @@
+{
+  "id": "PC-CMP-01-018",
+  "title": "Recovering the integer spectrum across edge densities",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Reconstruction from polynomial decks"
+  ],
+  "summary": "For every sequence of edge probabilities the polynomial deck determines the whole characteristic polynomial with probability tending to one. An algorithm with polynomial bit complexity recovers it without an input density. The graph itself can remain ambiguous.",
+  "sources": [
+    {
+      "name": "Alexander Farrugia. Graphs Having Most of Their Eigenvalues Shared by a Vertex Deleted Subgraph",
+      "url": "https://www.mdpi.com/2073-8994/13/9/1663"
+    },
+    {
+      "name": "Jing Lei, Alessandro Rinaldo. Consistency of spectral clustering in stochastic block models",
+      "url": "https://arxiv.org/abs/1312.2050"
+    },
+    {
+      "name": "Emmanuel Abbe, Jianqing Fan, Kaizheng Wang, Yiqiao Zhong. Entrywise Eigenvector Analysis of Random Matrices with Low Expected Rank",
+      "url": "https://arxiv.org/abs/1709.09565"
+    },
+    {
+      "name": "László Erdős, Antti Knowles, Horng-Tzer Yau, Jun Yin. Spectral statistics of Erdős-Rényi graphs I: Local semicircle law",
+      "url": "https://arxiv.org/abs/1103.1919"
+    },
+    {
+      "name": "Dragoš Cvetković and Mirko Lepović. Cospectral graphs with the same angles and with a minimal number of vertices",
+      "url": "https://www.jstor.org/stable/43666387"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

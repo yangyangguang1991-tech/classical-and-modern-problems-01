@@ -1,0 +1,31 @@
+{
+  "id": "PC-CMP-01-050",
+  "title": "Perfect restricted bases at the repetition length",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "One-sided errors and restricted bases"
+  ],
+  "summary": "At size 2s + 1 the only groups with a perfect restricted s-basis are the elementary abelian group of order 2 to the power 2s and the group of the same order with one cyclic factor of order four and all other factors of order two. Each has one automorphism orbit of unordered bases.",
+  "sources": [
+    {
+      "name": "Béla Bajnok, Connor Berson and Hoang Anh Just. On Perfect Bases in Finite Abelian Groups",
+      "url": "https://arxiv.org/abs/2211.13675"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "verify.py",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}

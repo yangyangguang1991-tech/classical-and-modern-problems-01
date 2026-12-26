@@ -1,0 +1,44 @@
+{
+  "id": "PC-CMP-01-086",
+  "title": "Real levels and critical scaling in a homogeneous chain",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Boundary feedback in finite chains"
+  ],
+  "summary": "For real couplings at both ends of a uniform path we count the limiting nonreal fraction and give the joint weak law of the real parts and scaled imaginary parts. In a one-way critical window the exact eventual count depends on the length modulo four. A further expansion decides the next threshold, including equality.",
+  "sources": [
+    {
+      "name": "Cui-Xian Guo et al. Exact solution of non-Hermitian systems with generalized boundary conditions: size-dependent boundary effect and fragility of skin effect",
+      "url": "https://arxiv.org/abs/2102.03781"
+    },
+    {
+      "name": "P. Wang, L. Jin, Z. Song. Non-Hermitian phase transition and eigenstate localization induced by asymmetric coupling",
+      "url": "https://arxiv.org/abs/1906.00610"
+    },
+    {
+      "name": "Balázs Hetényi, Balázs Dóra. Localized states and skin effect around non-Hermitian impurities in tight-binding models",
+      "url": "https://arxiv.org/abs/2508.00519"
+    },
+    {
+      "name": "P. Wang, K. L. Zhang, Z. Song. Semi-localization transition driven by a single asymmetrical tunneling",
+      "url": "https://arxiv.org/abs/1909.02888"
+    }
+  ],
+  "path": "README.md",
+  "article": "ARTICLE.md",
+  "references_path": "REFERENCES.md",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "code": "examples.cjs",
+  "authors": [
+    "Yang-Guang Yang"
+  ]
+}
